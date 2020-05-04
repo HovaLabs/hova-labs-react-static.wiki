@@ -1,0 +1,3 @@
+```
+yarn update-blog-manifest
+```
