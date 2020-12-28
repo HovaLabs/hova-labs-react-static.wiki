@@ -5,5 +5,5 @@
 # Adding New Pages
 
 ```
-update-route-list
+yarn update-route-list
 ```
