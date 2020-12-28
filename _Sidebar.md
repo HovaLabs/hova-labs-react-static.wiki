@@ -1,8 +1,9 @@
 ## Setup
-[[Getting Started]]
+- [[Getting Started]]
+- [[Deploying]]
 
 ## Blog
-[[Adding Blog Posts]]
+- [[Adding Blog Posts]]
 
 ## Pages
-[[Adding New Pages]]
+- [[Adding New Pages]]
