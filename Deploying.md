@@ -1,0 +1,1 @@
+Any merged ``develop`` --> ``master``branch PR is automatically deployed.
